@@ -24,13 +24,7 @@ latest_posts:
   limit: 5 # leave blank to include all the blog posts
 ---
 
-I'm a PhD candidate in Electrical and Computer Engineering at Rice University, working on machine learning, LLM reasoning, and computer vision.
-
-My research focuses on developing and evaluating AI models, with particular interests in foundation-model reasoning, uncertainty quantification, generative modeling, and reliable decision-making. I've published first-author research at ICLR, EMNLP (Outstanding Paper), and MICCAI, and have industry research experience developing medical AI at Johnson & Johnson and software development experience developing manufacturing software at Enovix Corporation (pre-IPO).
-
-### Seeking full-time job
-
-📢 I'm graduating in December 2026 and seeking full-time Research Scientist, Applied Scientist, and Research Engineer opportunities. Please reach out to me if interested (matthewyccheung at gmail dot com)!
+**Bio:** I am currently a Member of Technical Staff at a stealth startup working on reliable AI. I received my PhD in Electrical and Computer Engineering at Rice University mentored by [Ashok Veeraraghavan](https://profiles.rice.edu/faculty/ashok-veeraraghavan) and [Guha Balakrishnan](https://www.guhabalakrishnan.com/), working on machine learning, LLM reasoning, and computer vision. My research focused on developing and evaluating AI models, with particular interests in foundation-model reasoning, uncertainty quantification, generative modeling, and reliable decision-making. I've published first-author research at ICLR, EMNLP (Outstanding Paper), and MICCAI, and have industry research experience developing medical AI at Johnson & Johnson and software development experience developing manufacturing software at Enovix Corporation (pre-IPO).
 
 ### What I Can Build and Deliver
 

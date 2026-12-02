@@ -6,14 +6,6 @@ cv:
   website: https://matthewyccheung.github.io
 
   sections:
-    Summary:
-      - >-
-        Machine learning researcher and Rice University ECE Ph.D. candidate (expected Dec. 2026)
-        developing methods to evaluate and improve AI systems. First-author research at EMNLP
-        (Outstanding Paper; Oral), ICLR, and MICCAI (Spotlight) spanning LLM reasoning,
-        statistically rigorous model evaluation, computer vision, and generative imaging.
-        Industry experience building medical-imaging ML models for Phase 3 clinical-trial
-        applications and software for manufacturing R&D.
 
     Education:
       - institution: Rice University
@@ -52,6 +44,11 @@ cv:
           - "Tau Beta Pi, CA Lambda Chapter"
 
     Experience:
+      - company: Stealth Startup
+        position: Member of Technical Staff
+        location: Remote
+        start_date: 2026-12
+        summary: "Working on reliable AI"
       - company: Johnson & Johnson R&D
         position: AI/ML Intern, Computer Vision
         location: Remote
